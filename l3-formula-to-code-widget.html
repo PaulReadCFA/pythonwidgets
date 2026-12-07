@@ -27,16 +27,16 @@ button[aria-disabled=true]{opacity:.6;cursor:not-allowed}button[aria-disabled=tr
 </style>
 </head><body><div class="w">
 <div class="panel"><h2>From the formula to the code</h2><p class="sub">Choose a number to see which symbol and which variable match.</p><p class="note">Keyboard: press Tab to move between the buttons, then Enter or Space to choose one.</p>
-<div class="bar" role="group" aria-label="Choose a symbol"><button data-n="1" aria-pressed="false">1 FV<sub>t</sub></button><button data-n="2" aria-pressed="false">2 PV<sub>0</sub></button><button data-n="3" aria-pressed="false">3 r</button><button data-n="4" aria-pressed="false">4 t</button><button id="all" aria-pressed="false">Show all</button></div>
+<div class="bar" role="group" aria-label="Choose a symbol"><button data-n="1" aria-pressed="false">1 FV<sub><em>t</em></sub></button><button data-n="2" aria-pressed="false">2 PV<sub>0</sub></button><button data-n="3" aria-pressed="false">3 <em>r</em></button><button data-n="4" aria-pressed="false">4 <em>t</em></button><button id="all" aria-pressed="false">Show all</button></div>
 <p style="margin:0 0 4px"><strong>Formula</strong></p>
-<div class="out" style="font:28px/1.8 Georgia,serif;text-align:center;background:#fff"><span class="t" data-n="1">FV<sub>t</sub></span> = <span class="t" data-n="2">PV<sub>0</sub></span> &times; (1 + <span class="t" data-n="3">r</span>)<sup><span class="t" data-n="4">t</span></sup></div>
+<div class="out" style="font:28px/1.8 Georgia,serif;text-align:center;background:#fff"><span class="t" data-n="1">FV<sub><em>t</em></sub></span> = <span class="t" data-n="2">PV<sub>0</sub></span> &times; (1 + <span class="t" data-n="3"><em>r</em></span>)<sup><span class="t" data-n="4"><em>t</em></span></sup></div>
 <p style="margin:12px 0 4px"><strong>Code</strong></p>
 <pre class="out mono" style="margin:0;overflow-x:auto;background:#fff" tabindex="0"><span class="t" data-n="1">assetsAtRetirement</span> = <span class="t" data-n="2">currentSavings</span> * (1 + <span class="t" data-n="3">rate</span>)**<span class="t" data-n="4">yearsUntilRetirement</span></pre>
 <div class="tw" tabindex="0" role="region" aria-label="Each symbol and its variable, scrollable"><table style="margin-top:12px"><caption style="text-align:left;font-weight:bold;padding-bottom:4px">Each symbol and its variable</caption><thead><tr><th>No.</th><th>Symbol</th><th>Meaning</th><th>Variable in the code</th></tr></thead><tbody>
-<tr data-n="1"><td>1<span class="sel"></span></td><td>FV<sub>t</sub></td><td>The future value at time t</td><td class="mono">assetsAtRetirement</td></tr>
+<tr data-n="1"><td>1<span class="sel"></span></td><td>FV<sub><em>t</em></sub></td><td>The future value at time <em>t</em></td><td class="mono">assetsAtRetirement</td></tr>
 <tr data-n="2"><td>2<span class="sel"></span></td><td>PV<sub>0</sub></td><td>The present value: the savings today</td><td class="mono">currentSavings</td></tr>
-<tr data-n="3"><td>3<span class="sel"></span></td><td>r</td><td>The annual return, as a decimal</td><td class="mono">rate</td></tr>
-<tr data-n="4"><td>4<span class="sel"></span></td><td>t</td><td>The number of years</td><td class="mono">yearsUntilRetirement</td></tr></tbody></table></div>
+<tr data-n="3"><td>3<span class="sel"></span></td><td><em>r</em></td><td>The annual return, as a decimal</td><td class="mono">rate</td></tr>
+<tr data-n="4"><td>4<span class="sel"></span></td><td><em>t</em></td><td>The number of years</td><td class="mono">yearsUntilRetirement</td></tr></tbody></table></div>
 <div class="vh" role="status" aria-live="polite" id="live"></div></div>
 <style>.t.on{background:var(--lb);border-bottom:3px solid var(--navy);font-weight:bold}</style>
 </div>
